@@ -61,6 +61,7 @@ Leetcode questions I solved
 | [1032-stream-of-characters](https://github.com/shamshad-ansari/leetcode/tree/master/1032-stream-of-characters) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/shamshad-ansari/leetcode/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/shamshad-ansari/leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1352-product-of-the-last-k-numbers](https://github.com/shamshad-ansari/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1539-kth-missing-positive-number](https://github.com/shamshad-ansari/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1584-min-cost-to-connect-all-points](https://github.com/shamshad-ansari/leetcode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/shamshad-ansari/leetcode/tree/master/1631-path-with-minimum-effort) |
@@ -288,6 +289,7 @@ Leetcode questions I solved
 | [0973-k-closest-points-to-origin](https://github.com/shamshad-ansari/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/shamshad-ansari/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/shamshad-ansari/leetcode/tree/master/1344-angle-between-hands-of-a-clock) |
+| [1352-product-of-the-last-k-numbers](https://github.com/shamshad-ansari/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shamshad-ansari/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3870-count-commas-in-range](https://github.com/shamshad-ansari/leetcode/tree/master/3870-count-commas-in-range) |
 ## String
@@ -352,6 +354,7 @@ Leetcode questions I solved
 | [0901-online-stock-span](https://github.com/shamshad-ansari/leetcode/tree/master/0901-online-stock-span) |
 | [0981-time-based-key-value-store](https://github.com/shamshad-ansari/leetcode/tree/master/0981-time-based-key-value-store) |
 | [1032-stream-of-characters](https://github.com/shamshad-ansari/leetcode/tree/master/1032-stream-of-characters) |
+| [1352-product-of-the-last-k-numbers](https://github.com/shamshad-ansari/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1396-design-underground-system](https://github.com/shamshad-ansari/leetcode/tree/master/1396-design-underground-system) |
 ## Doubly-Linked List
 |  |
@@ -427,6 +430,7 @@ Leetcode questions I solved
 | [0560-subarray-sum-equals-k](https://github.com/shamshad-ansari/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/shamshad-ansari/leetcode/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/shamshad-ansari/leetcode/tree/master/0930-binary-subarrays-with-sum) |
+| [1352-product-of-the-last-k-numbers](https://github.com/shamshad-ansari/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shamshad-ansari/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/shamshad-ansari/leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Sliding Window
@@ -557,6 +561,7 @@ Leetcode questions I solved
 | ------- |
 | [0901-online-stock-span](https://github.com/shamshad-ansari/leetcode/tree/master/0901-online-stock-span) |
 | [1032-stream-of-characters](https://github.com/shamshad-ansari/leetcode/tree/master/1032-stream-of-characters) |
+| [1352-product-of-the-last-k-numbers](https://github.com/shamshad-ansari/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
