@@ -6,8 +6,10 @@ class Solution:
         total = 0
         for num in nums:
             cum += num
-            prefix[cum] += 1
             req = cum - k
+
             if req in prefix:
                 total += prefix[req]
+                
+            prefix[cum] += 1
         return total
