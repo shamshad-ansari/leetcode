@@ -14,6 +14,7 @@ Leetcode questions I solved
 | [0035-search-insert-position](https://github.com/shamshad-ansari/leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/shamshad-ansari/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/shamshad-ansari/leetcode/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/shamshad-ansari/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/shamshad-ansari/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/shamshad-ansari/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/shamshad-ansari/leetcode/tree/master/0056-merge-intervals) |
@@ -192,6 +193,7 @@ Leetcode questions I solved
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shamshad-ansari/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/shamshad-ansari/leetcode/tree/master/0053-maximum-subarray) |
 | [0091-decode-ways](https://github.com/shamshad-ansari/leetcode/tree/master/0091-decode-ways) |
 | [0120-triangle](https://github.com/shamshad-ansari/leetcode/tree/master/0120-triangle) |
@@ -363,6 +365,7 @@ Leetcode questions I solved
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shamshad-ansari/leetcode/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/shamshad-ansari/leetcode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/shamshad-ansari/leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/shamshad-ansari/leetcode/tree/master/0155-min-stack) |
@@ -375,6 +378,7 @@ Leetcode questions I solved
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shamshad-ansari/leetcode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/shamshad-ansari/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shamshad-ansari/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/shamshad-ansari/leetcode/tree/master/0901-online-stock-span) |
@@ -499,6 +503,7 @@ Leetcode questions I solved
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shamshad-ansari/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shamshad-ansari/leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shamshad-ansari/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/shamshad-ansari/leetcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/shamshad-ansari/leetcode/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/shamshad-ansari/leetcode/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/shamshad-ansari/leetcode/tree/master/0148-sort-list) |
