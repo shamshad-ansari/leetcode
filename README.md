@@ -204,6 +204,7 @@ Leetcode questions I solved
 | [0678-valid-parenthesis-string](https://github.com/shamshad-ansari/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0773-sliding-puzzle](https://github.com/shamshad-ansari/leetcode/tree/master/0773-sliding-puzzle) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/shamshad-ansari/leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1143-longest-common-subsequence](https://github.com/shamshad-ansari/leetcode/tree/master/1143-longest-common-subsequence) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/shamshad-ansari/leetcode/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/shamshad-ansari/leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 ## Shortest Path
@@ -327,6 +328,7 @@ Leetcode questions I solved
 | [1002-find-common-characters](https://github.com/shamshad-ansari/leetcode/tree/master/1002-find-common-characters) |
 | [1032-stream-of-characters](https://github.com/shamshad-ansari/leetcode/tree/master/1032-stream-of-characters) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/shamshad-ansari/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1143-longest-common-subsequence](https://github.com/shamshad-ansari/leetcode/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/shamshad-ansari/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1396-design-underground-system](https://github.com/shamshad-ansari/leetcode/tree/master/1396-design-underground-system) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/shamshad-ansari/leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
@@ -618,4 +620,8 @@ Leetcode questions I solved
 |  |
 | ------- |
 | [0158-read-n-characters-given-read4-ii-call-multiple-times](https://github.com/shamshad-ansari/leetcode/tree/master/0158-read-n-characters-given-read4-ii-call-multiple-times) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/shamshad-ansari/leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
