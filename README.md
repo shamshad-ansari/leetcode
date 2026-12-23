@@ -53,6 +53,7 @@ Leetcode questions I solved
 | [0724-find-pivot-index](https://github.com/shamshad-ansari/leetcode/tree/master/0724-find-pivot-index) |
 | [0773-sliding-puzzle](https://github.com/shamshad-ansari/leetcode/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/shamshad-ansari/leetcode/tree/master/0778-swim-in-rising-water) |
+| [0860-lemonade-change](https://github.com/shamshad-ansari/leetcode/tree/master/0860-lemonade-change) |
 | [0885-spiral-matrix-iii](https://github.com/shamshad-ansari/leetcode/tree/master/0885-spiral-matrix-iii) |
 | [0904-fruit-into-baskets](https://github.com/shamshad-ansari/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/shamshad-ansari/leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -396,6 +397,7 @@ Leetcode questions I solved
 | [0253-meeting-rooms-ii](https://github.com/shamshad-ansari/leetcode/tree/master/0253-meeting-rooms-ii) |
 | [0409-longest-palindrome](https://github.com/shamshad-ansari/leetcode/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/shamshad-ansari/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0860-lemonade-change](https://github.com/shamshad-ansari/leetcode/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/shamshad-ansari/leetcode/tree/master/0942-di-string-match) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/shamshad-ansari/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shamshad-ansari/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
