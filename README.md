@@ -62,6 +62,7 @@ Leetcode questions I solved
 | [0977-squares-of-a-sorted-array](https://github.com/shamshad-ansari/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1002-find-common-characters](https://github.com/shamshad-ansari/leetcode/tree/master/1002-find-common-characters) |
 | [1032-stream-of-characters](https://github.com/shamshad-ansari/leetcode/tree/master/1032-stream-of-characters) |
+| [1151-minimum-swaps-to-group-all-1s-together](https://github.com/shamshad-ansari/leetcode/tree/master/1151-minimum-swaps-to-group-all-1s-together) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/shamshad-ansari/leetcode/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/shamshad-ansari/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shamshad-ansari/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -453,6 +454,7 @@ Leetcode questions I solved
 | [0219-contains-duplicate-ii](https://github.com/shamshad-ansari/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0904-fruit-into-baskets](https://github.com/shamshad-ansari/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/shamshad-ansari/leetcode/tree/master/0930-binary-subarrays-with-sum) |
+| [1151-minimum-swaps-to-group-all-1s-together](https://github.com/shamshad-ansari/leetcode/tree/master/1151-minimum-swaps-to-group-all-1s-together) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shamshad-ansari/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/shamshad-ansari/leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shamshad-ansari/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
