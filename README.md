@@ -301,6 +301,7 @@ Leetcode questions I solved
 | [1352-product-of-the-last-k-numbers](https://github.com/shamshad-ansari/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shamshad-ansari/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3870-count-commas-in-range](https://github.com/shamshad-ansari/leetcode/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/shamshad-ansari/leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -340,6 +341,7 @@ Leetcode questions I solved
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/shamshad-ansari/leetcode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shamshad-ansari/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3612-process-string-with-special-operations-i](https://github.com/shamshad-ansari/leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/shamshad-ansari/leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -435,6 +437,7 @@ Leetcode questions I solved
 | [0158-read-n-characters-given-read4-ii-call-multiple-times](https://github.com/shamshad-ansari/leetcode/tree/master/0158-read-n-characters-given-read4-ii-call-multiple-times) |
 | [0885-spiral-matrix-iii](https://github.com/shamshad-ansari/leetcode/tree/master/0885-spiral-matrix-iii) |
 | [3612-process-string-with-special-operations-i](https://github.com/shamshad-ansari/leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/shamshad-ansari/leetcode/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
