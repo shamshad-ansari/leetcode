@@ -22,6 +22,7 @@ Leetcode questions I solved
 | [0057-insert-interval](https://github.com/shamshad-ansari/leetcode/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/shamshad-ansari/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/shamshad-ansari/leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/shamshad-ansari/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/shamshad-ansari/leetcode/tree/master/0078-subsets) |
 | [0120-triangle](https://github.com/shamshad-ansari/leetcode/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/shamshad-ansari/leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -265,6 +266,7 @@ Leetcode questions I solved
 | ------- |
 | [0049-group-anagrams](https://github.com/shamshad-ansari/leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/shamshad-ansari/leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/shamshad-ansari/leetcode/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/shamshad-ansari/leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/shamshad-ansari/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/shamshad-ansari/leetcode/tree/master/0217-contains-duplicate) |
@@ -502,6 +504,7 @@ Leetcode questions I solved
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/shamshad-ansari/leetcode/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/shamshad-ansari/leetcode/tree/master/0075-sort-colors) |
 | [0252-meeting-rooms](https://github.com/shamshad-ansari/leetcode/tree/master/0252-meeting-rooms) |
 ## Geometry
 |  |
@@ -522,6 +525,7 @@ Leetcode questions I solved
 | [0027-remove-element](https://github.com/shamshad-ansari/leetcode/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shamshad-ansari/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/shamshad-ansari/leetcode/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/shamshad-ansari/leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/shamshad-ansari/leetcode/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/shamshad-ansari/leetcode/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/shamshad-ansari/leetcode/tree/master/0148-sort-list) |
@@ -638,4 +642,8 @@ Leetcode questions I solved
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/shamshad-ansari/leetcode/tree/master/1143-longest-common-subsequence) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shamshad-ansari/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
